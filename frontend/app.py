@@ -44,7 +44,7 @@ VLLM_URL = f'http://container_vllm_xoo:{os.getenv("VLLM_PORT")}/status'
 BACKEND_URL = f'http://container_backend:{os.getenv("BACKEND_PORT")}/docker'
 
 
-DEFAULT_PROMPT = "You are a merchant on the Silk Road in the 13th century. Write a journal entry describing a typical day, including the sights, sounds, people you meet, and the risks you face"
+DEFAULT_PROMPT = "You are a merchant on the Silk Road in the 12th century. Write a journal entry describing a typical day, including the sights, sounds, people you meet, and the risks you face"
 DEFAULT_IMAGE = f'/usr/src/app/video/dragon.png'
 DEFAULT_VIDEO = f'/usr/src/app/video/napoli.mp4'
 
